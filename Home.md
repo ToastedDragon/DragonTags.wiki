@@ -10,3 +10,9 @@ DragonTags can be useful for things like advancement packs, building, among many
 
 1. Title of tag/entity type
 2. Below the title everything included in that tag
+
+## Pages
+
+- [Block tags](https://github.com/DragonPoika/DragonTags/wiki/Block-tags)
+- [Entity types](https://github.com/DragonPoika/DragonTags/wiki/Entity-types)
+- [Item tags](https://github.com/DragonPoika/DragonTags/wiki/Item-tags)
