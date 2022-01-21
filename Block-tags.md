@@ -1,0 +1,31 @@
+This page includes all [block tags](https://minecraft.fandom.com/wiki/Tag#Block_tags) in DragonTags.
+## #dtags:container
+- chest
+- ender_chest
+- trapped_chest
+- furnace
+- barrel
+- jukebox
+- blast_furnace
+- smoker
+- Shulker Boxes, or #minecraft:shulker_boxes
+## #dtags:glass
+- Glass blocks, or #minecraft:impermeable
+- red_stained_glass_pane
+- orange_stained_glass_pane
+- yellow_stained_glass_pane
+- green_stained_glass_pane
+- lime_stained_glass_pane
+- white_stained_glass_pane
+- blue_stained_glass_pane
+- light_blue_stained_glass_pane
+- glass_pane
+- pink_stained_glass_pane
+- gray_stained_glass_pane
+- light_gray_stained_glass_pane
+- white_stained_glass_pane
+- black_stained_glass_pane
+- brown_stained_glass_pane
+- purple_stained_glass_pane
+- magenta_stained_glass_pane
+- cyan_stained_glass_pane
