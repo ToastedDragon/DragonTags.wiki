@@ -40,3 +40,23 @@ All item tags in DragonTags.
 - weeping_vines
 - vines
 - glow_lichen
+## #dtags:material_iron
+- raw_iron
+- iron_ingot
+- iron_nugget
+- iron_block
+- iron_helmet
+- iron_chestplate
+- iron_leggings
+- iron_boots
+- Iron ores, or #minecraft:iron ores
+- iron_hoe
+- iron_pickaxe
+- iron_sword
+- iron_axe
+- iron_shovel
+- raw_iron_block
+- iron_bars
+- iron_door
+- iron_trapdoor
+- iron_horse_armor
