@@ -126,3 +126,6 @@ All the different entity types in DragonTags.
 - giant
 - illusioner
 - zombie_horse
+## Pig
+- pig
+- [Piglin mobs](https://github.com/DragonPoika/DragonTags/wiki/Entity-types/#piglins)
